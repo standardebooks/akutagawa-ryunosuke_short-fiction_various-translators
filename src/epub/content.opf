@@ -58,7 +58,7 @@
 		<dc:creator id="author">Akutagawa Ryūnosuke</dc:creator>
 		<meta property="file-as" refines="#author">Akutagawa, Ryūnosuke</meta>
 		<meta property="alternate-script" refines="#author">芥川 龍之介</meta>
-		<link href="https://en.wikipedia.org/wiki/Akutagawa_Ry%C5%ABnosuke" refines="#author" rel="schema:sameAs"/>
+		<link href="https://en.wikipedia.org/wiki/Ry%C5%ABnosuke_Akutagawa" refines="#author" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n79091265.html" refines="#author" rel="schema:sameAs"/>
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
 		<dc:contributor id="translator-1">Glenn W. Shaw</dc:contributor>
