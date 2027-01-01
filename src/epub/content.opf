@@ -50,6 +50,9 @@
 		<!-- "The Story of a Fallen Head" and "Tu Tzuchun"-->
 		<dc:source>https://en.wikisource.org/wiki/Eminent_Authors_of_Contemporary_Japan/Volume_1</dc:source>
 		<dc:source>https://en.wikisource.org/wiki/File:Eminent_Authors_of_Contemporary_Japan.pdf</dc:source>
+		<!-- "Autumn" -->
+		<dc:source>https://en.wikisource.org/wiki/Eminent_Authors_of_Contemporary_Japan/Volume_2/Autumn</dc:source>
+		<dc:source>https://en.wikisource.org/wiki/File:Eminent_Authors_of_Contemporary_Japan,_volume_2.pdf</dc:source>
 		<meta property="schema:wordCount">40295</meta>
 		<meta property="schema:educationalLevel">68.5</meta>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
